@@ -28,7 +28,7 @@ gem "solid_cache"
 gem "solid_queue"
 gem "solid_cable"
 
-gem "devise", "~> 4.9"
+gem "devise", "~> 5.0"
 gem "activeadmin"
 
 
